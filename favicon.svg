@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>ZT</title>
+  <path fill="#252525" d="M0 0h64v64H0z"/>
+  <path fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="square" stroke-linejoin="miter" d="M10 19h19L10 45h19M37 19h17M45.5 19v26"/>
+</svg>
