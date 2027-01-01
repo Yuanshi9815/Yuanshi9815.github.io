@@ -6,6 +6,7 @@
 <meta name="description" content="Zhenxiong Tan, Ph.D. candidate at NUS. Research in Physical AI, large language models, and robot foundation models.">
 <title>Zhenxiong Tan | 谭振雄</title>
 <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<link rel="privacy-policy" href="https://statcounter.com/about/legal/#privacy">
 <style>
 :root{color-scheme:light;--ink:#252525;--muted:#666666;--link:#24517d;--line:#e1e1e1;--success:#287042}
 *{box-sizing:border-box}
@@ -80,6 +81,19 @@ button.addEventListener('click',async ()=>{
   button.classList.add('feedback');
   timer=setTimeout(()=>{button.classList.remove('copied','feedback');clearTimer=setTimeout(()=>{status.textContent=''},210)},1500);
 });
+</script>
+<!-- Statcounter: invisible, privacy-aware analytics -->
+<script>
+if (navigator.globalPrivacyControl !== true && navigator.doNotTrack !== '1' && window.doNotTrack !== '1') {
+  window.sc_project = 13384680;
+  window.sc_invisible = 1;
+  window.sc_security = "e01ca8d0";
+  window.sc_client_storage = "disabled";
+  const tracker = document.createElement('script');
+  tracker.async = true;
+  tracker.src = 'https://www.statcounter.com/counter/counter.js';
+  document.head.appendChild(tracker);
+}
 </script>
 </body>
 </html>
